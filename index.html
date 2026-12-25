@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WEBIX — modern web design and development studio.">
+  <meta name="theme-color" content="#ffffff">
+  <title>WEBIX — Web Design & Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#home">WEB<span>IX</span><i>.</i></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="navigation">
+      <a href="#home" data-i18n="navHome">Ana səhifə</a>
+      <a href="#services" data-i18n="navServices">Xidmətlər</a>
+      <a href="#projects" data-i18n="navProjects">Layihələr</a>
+      <a href="#process" data-i18n="navProcess">İş prosesi</a>
+      <a href="#contact" data-i18n="navContact">Əlaqə</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="languages" aria-label="Language">
+        <button class="lang active" data-lang="az">AZ</button>
+        <button class="lang" data-lang="en">EN</button>
+        <button class="lang" data-lang="ru">RU</button>
+      </div>
+      <a href="#contact" class="header-cta" data-i18n="headerCta">Layihəyə başlayaq ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">Rəqəmsal dünyada yeni yanaşma</span></div>
+
+        <h1 data-i18n="heroTitle">
+          İdeyanızı <span>rəqəmsal</span> dünyaya daşıyın.
+        </h1>
+
+        <p class="hero-description" data-i18n="heroText">
+          Biznesiniz üçün müasir, funksional və istifadəçi dostu veb saytlar hazırlayırıq.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary" data-i18n="heroButton">Layihələrə baxın ↗</a>
+          <a href="#services" class="button button-outline" data-i18n="heroSecondary">Xidmətlərimiz</a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-line"></span>
+          <span data-i18n="heroNote">Dizayn. Texnologiya. Nəticə.</span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="art-glow"></div>
+        <div class="browser-card">
+          <div class="browser-bar">
+            <div class="browser-dots"><i></i><i></i><i></i></div>
+            <span>webix.studio</span>
+            <span class="browser-menu">•••</span>
+          </div>
+          <div class="browser-content">
+            <div class="mini-logo">WEB<span>IX</span></div>
+            <div class="mini-heading">Digital<br><span>experiences.</span></div>
+            <div class="mini-description">Ideas become reality.</div>
+            <div class="mini-shapes">
+              <div></div><div></div><div></div>
+            </div>
+            <div class="mini-footer">DESIGN · DEVELOPMENT · WEB</div>
+          </div>
+        </div>
+        <div class="floating-label label-one">✦ Creative design</div>
+        <div class="floating-label label-two">↗ Modern websites</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span data-i18n="stripText">Rəqəmsal layihələr üçün yaradıcı yanaşma</span>
+      <span class="strip-mark">WEBIX®</span>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading reveal">
+        <span class="section-kicker" data-i18n="servicesKicker">XİDMƏTLƏR</span>
+        <h2 data-i18n="servicesTitle">Rəqəmsal ehtiyaclarınız üçün həllər.</h2>
+        <p data-i18n="servicesText">İdeyadan hazır veb sayta qədər — hər mərhələdə diqqət və keyfiyyət.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">✳</div>
+          <span class="card-number">01 / 03</span>
+          <h3 data-i18n="serviceOneTitle">Veb dizayn</h3>
+          <p data-i18n="serviceOneText">Brendinizə uyğun, estetik və rahat istifadə olunan interfeyslər.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">&lt;/&gt;</div>
+          <span class="card-number">02 / 03</span>
+          <h3 data-i18n="serviceTwoTitle">Veb proqramlaşdırma</h3>
+          <p data-i18n="serviceTwoText">Sürətli, funksional və müasir texnologiyalarla hazırlanmış saytlar.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon">▣</div>
+          <span class="card-number">03 / 03</span>
+          <h3 data-i18n="serviceThreeTitle">Mobil uyğunluq</h3>
+          <p data-i18n="serviceThreeText">Telefon, planşet və kompüterdə rahat görünən veb səhifələr.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-kicker" data-i18n="projectsKicker">PORTFOLİO</span>
+        <h2 data-i18n="projectsTitle">Seçilmiş işlər.</h2>
+        <p data-i18n="projectsText">Bacarıqlarımızı nümayiş etdirən konsept və demo layihələr.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-image restaurant-image">
+            <span class="project-tag">DEMO PROJECT</span>
+            <div class="restaurant-preview">
+              <small>RESTAURANT EXPERIENCE</small>
+              <strong>Good food.<br>Good mood.</strong>
+              <span>EXPLORE MENU ↗</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div><h3>Restaurant Website</h3><p data-i18n="projectOne">Restoran üçün veb sayt konsepti</p></div>
+            <span>01</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image shop-image">
+            <span class="project-tag">DEMO PROJECT</span>
+            <div class="shop-preview">
+              <small>YOUR DAILY STYLE</small>
+              <strong>Less, but<br>better.</strong>
+              <span>DISCOVER ↗</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div><h3>Online Store</h3><p data-i18n="projectTwo">Onlayn mağaza dizayn konsepti</p></div>
+            <span>02</span>
+          </div>
+        </article>
+      </div>
+      <p class="demo-notice" data-i18n="demoNotice">Nümayiş layihələridir. Real müştəri sifarişləri kimi təqdim edilmir.</p>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section process-inner">
+        <div class="section-heading reveal">
+          <span class="section-kicker" data-i18n="processKicker">İŞ PROSESİ</span>
+          <h2 data-i18n="processTitle">İdeyadan nəticəyə.</h2>
+          <p data-i18n="processText">Aydın mərhələlər, diqqətli yanaşma və ardıcıl inkişaf.</p>
+        </div>
+        <div class="process-list">
+          <div class="process-item reveal"><span>01</span><div><h3 data-i18n="processOneTitle">Tanışlıq</h3><p data-i18n="processOneText">Layihənin məqsədini və ehtiyaclarını öyrənirik.</p></div><b>↗</b></div>
+          <div class="process-item reveal"><span>02</span><div><h3 data-i18n="processTwoTitle">Dizayn</h3><p data-i18n="processTwoText">Saytın görünüşünü və strukturunu hazırlayırıq.</p></div><b>↗</b></div>
+          <div class="process-item reveal"><span>03</span><div><h3 data-i18n="processThreeTitle">Hazırlanma</h3><p data-i18n="processThreeText">Dizaynı işlək veb sayta çeviririk.</p></div><b>↗</b></div>
+          <div class="process-item reveal"><span>04</span><div><h3 data-i18n="processFourTitle">Yoxlama</h3><p data-i18n="processFourText">Müxtəlif ekranlarda yoxlayır və səhvləri düzəldirik.</p></div><b>↗</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-box reveal">
+        <span class="section-kicker" data-i18n="contactKicker">ƏLAQƏ</span>
+        <h2 data-i18n="contactTitle">Gəlin ideyanızı müzakirə edək.</h2>
+        <p data-i18n="contactText">Yeni layihə haqqında danışmaq üçün bizimlə əlaqə saxlayın.</p>
+        <a class="button button-light" href="mailto:hello@example.com" data-i18n="contactButton">E-poçt yazın ↗</a>
+        <small data-i18n="emailNotice">Nümunə e-poçt ünvanı sonradan real əlaqə ünvanı ilə əvəz edilməlidir.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home">WEB<span>IX</span><i>.</i></a>
+    <p data-i18n="footerText">Müasir veb təcrübələri yaradırıq.</p>
+    <span>© 2026 WEBIX</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
